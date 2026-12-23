@@ -17,11 +17,12 @@
 WiFiClientSecure secured_client;
 UniversalTelegramBot bot(BOT_TOKEN, secured_client);
 
-void setup() {
+void setup()
+{
   Serial.begin(115200);
   Serial.println();
 
- // attempt to connect to Wifi network:
+  // attempt to connect to Wifi network:
   Serial.print("Connecting to Wifi SSID ");
   Serial.print(WIFI_SSID);
   WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
@@ -48,6 +49,6 @@ void setup() {
   bot.sendMessage(CHAT_ID, "Bot started up", "");
 }
 
-void loop() {
-
+void loop()
+{
 }
